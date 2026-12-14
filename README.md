@@ -2,7 +2,13 @@
 
 # Applied Math & Core Mechanics: Systems, Uncertainty, and LLMs
 
-A structured reference repository documenting **16 foundational mathematical and mechanistic concepts** across distributed systems performance, probabilistic/causal reasoning, and Large Language Model (LLM) internals—built from an applied math and first-principles perspective without relying on heavy code abstractions.
+A structured reference repository documenting **18 foundational mathematical and mechanistic concepts** across distributed systems performance, probabilistic/causal reasoning, and Large Language Model (LLM) internals—built from an applied math and first-principles perspective without relying on heavy code abstractions.
+
+---
+
+# Applied Math & Core Mechanics: Systems, Uncertainty, and LLMs
+
+A structured reference repository documenting **18 foundational mathematical and mechanistic concepts** across distributed systems performance, probabilistic/statistical/causal reasoning, and Large Language Model (LLM) internals—built from an applied math and first-principles perspective without relying on coding.
 
 ---
 
@@ -20,12 +26,14 @@ A structured reference repository documenting **16 foundational mathematical and
 
 ---
 
-## 2. Probability, Uncertainty & Causality (3 Topics)
+## 2. Probability, Uncertainty, Statistics & Causality (5 Topics)
 
 * **Bayes' Theorem:** Updating prior beliefs ($P(H)$) into posterior probabilities ($P(H \mid E)$) given observed evidence ($E$):
   $$P(H \mid E) = \frac{P(E \mid H)\,P(H)}{P(E)}$$
+* **Wilson Score Interval:** A binomial confidence interval method that estimates a reliable lower and upper bound for a true positive proportion ($\hat{p}$ over $n$ trials)—avoiding the flaws of normal approximation when sample size $n$ is small or success rate is near $0\%$ or $100\%$.
 * **Gaussian Process (GP):** A non-parametric distribution over functions defined by a mean function and a covariance (kernel) function $k(x, x')$, providing both predictions and explicit uncertainty bounds.
 * **Causal Inference:** Distinguishing cause-and-effect relationships from mere statistical correlation—evaluating interventions and counterfactuals rather than observational associations alone.
+* **Matrix & Vector:** Representing quantities, features, transformations, and relationships as ordered arrays—vectors ($\mathbf{v} \in \mathbb{R}^d$) and matrices ($\mathbf{A} \in \mathbb{R}^{m \times n}$)—and using dot products, norms, and matrix multiplication to model linear mappings and projections.
 
 ---
 
@@ -45,5 +53,5 @@ A structured reference repository documenting **16 foundational mathematical and
 | Domain | Count | Core Focus |
 | :--- | :---: | :--- |
 | Systems, Performance & Resilience | 8 | Flow, queues, tail behavior, fault tolerance |
-| Probability, Uncertainty & Causality | 3 | Belief updates, functional uncertainty, cause vs. correlation |
+| Probability, Uncertainty, Statistics & Causality | 5 | Belief updates, interval bounds, functional uncertainty, cause vs. correlation, linear algebra structures |
 | AI / LLM Core & Applications | 5 | Retrieval, attention mechanics, probability/loss, vector geometry |
