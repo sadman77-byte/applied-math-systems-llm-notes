@@ -1,9 +1,5 @@
 # Applied-math-systems-llm-notes
 
-# Applied Math & Core Mechanics: Systems, Uncertainty, and LLMs
-
-A structured reference repository documenting **18 foundational mathematical and mechanistic concepts** across distributed systems performance, probabilistic/causal reasoning, and Large Language Model (LLM) internals—built from an applied math and first-principles perspective without relying on heavy code abstractions.
-
 ---
 
 # Applied Math & Core Mechanics: Systems, Uncertainty, and LLMs
